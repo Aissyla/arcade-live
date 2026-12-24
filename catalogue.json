@@ -1,4 +1,4 @@
 {
- "data": "{\"serial\":1798130558679,\"games\":[{\"id\":\"iceberg\",\"title\":\"ICEBERG\",\"version\":\"1.0.0\",\"file\":\"iceberg.jeu\",\"size\":340995,\"sha256\":\"312b3a02f7dc54d3b9754bc753d84beaf6e885f7d6465de5c99741cf6de07f52\"}],\"blocked\":[],\"launcher\":null}",
- "signature": "YNQFyqkdJ+ro3X3Gj2PAcfP3A5F8X7YwM1wes1NfQWkG3xKZAugzhCMwGme7tdQUCJM+wNrd2xBOww7B2c83BQ=="
+ "data": "{\"serial\":1798132772245,\"games\":[{\"id\":\"iceberg\",\"title\":\"ICEBERG\",\"version\":\"1.1.1\",\"file\":\"iceberg.jeu\",\"size\":345691,\"sha256\":\"999939cc95a83e020f0c43381cd75a2a7a3e7be1e2380da0f18dce1da136e88c\"}],\"blocked\":[],\"launcher\":null}",
+ "signature": "UZB5yfZXCJOUeW/pWtkuGdEleDx4NbFsur9Yfqy8pAjU1a8+ZPjjxcrcFcok8CF/8t/Npf3WieoYRMyWUcY6CA=="
 }
