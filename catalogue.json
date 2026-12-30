@@ -1,4 +1,4 @@
 {
- "data": "{\"serial\":1798665488230,\"games\":[{\"id\":\"dolls-run\",\"title\":\"DOLL'S RUN\",\"version\":\"1.3.7\",\"file\":\"dolls-run.jeu\",\"size\":519124,\"sha256\":\"ea9bf759ddc7d2f7230c024d95a7fad506d086e8bce7e1616a43a2c384cf8e82\"},{\"id\":\"iceberg\",\"title\":\"ICEBERG\",\"version\":\"1.5.8\",\"file\":\"iceberg.jeu\",\"size\":405563,\"sha256\":\"2830027630aa8ef2158719b8e398ad8efae1a8df98080340744985b0cf8888e1\"}],\"blocked\":[],\"launcher\":null}",
- "signature": "NrbU7zg/DBl8/n+f+Rnq+1w7Qiva6R4BZbUENNlfQa7B1AG8PlipiwbqRbkKMqK9g8FSuctohdghDMY/1AkMCg=="
+ "data": "{\"serial\":1798668015102,\"games\":[{\"id\":\"dolls-run\",\"title\":\"DOLL'S RUN\",\"version\":\"1.4.1\",\"file\":\"dolls-run.jeu\",\"size\":522323,\"sha256\":\"606e73bb877e16fa9dba4567f82c37da6852e1aaa77cda3d3445df8b116b6cfa\"},{\"id\":\"iceberg\",\"title\":\"ICEBERG\",\"version\":\"1.5.8\",\"file\":\"iceberg.jeu\",\"size\":405563,\"sha256\":\"2830027630aa8ef2158719b8e398ad8efae1a8df98080340744985b0cf8888e1\"}],\"blocked\":[],\"launcher\":null}",
+ "signature": "9KTZCOn57ZtXfaqoo0Vws8t5PbCfGkUx3EdohHeW5eqNFe4EP6zcepKBSffr/col9XxiUG40S+R/utqX4Et9BQ=="
 }
